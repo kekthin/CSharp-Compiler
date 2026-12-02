@@ -1,0 +1,8 @@
+{
+  "version": "1.0.6",
+  "channel": "stable",
+  "releaseNotes": "Practice mode now checks the result, not the exact layout: punctuation, spaces, upper/lower case, blank lines and your own prompts (like \"Whats your name?\") no longer fail a test, while every word and number must still be right. Enter in the autocomplete list now only completes the word (like Visual Studio) and no longer jumps to a new line, so Console.WriteLine + Enter is ready for the (. Includes everything from 1.0.5: Practice mode, the reference table and the 30-chapter C# Book.",
+  "installer": "DownloadEXEFolder/CSharpCompiler-Setup.exe",
+  "sha256": "AD3B9F343230725213CE59A3AE3DD25211108E573C443451803DE89723A0817F",
+  "size": 91265125
+}
