@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "channel": "stable",
-  "releaseNotes": "New Donations button on the start screen: support C# Compiler with Bit by scanning the QR code with your phone (it's optional and unlocks nothing). Includes everything from 1.0.6: fair Practice checking, the Enter fix in autocomplete, Practice mode, the reference table and the 30-chapter C# Book.",
+  "releaseNotes": "Practice mode: after Check, the results now always open big enough to read, even after you resized the task and the editor (before, they could shrink to nothing, so you couldn't see what was wrong). The results have their own divider to resize them, a Hide button, and Show results to bring them back. Includes everything from 1.0.7: the Donations button, fair Practice checking, the Enter fix in autocomplete, the reference table and the 30-chapter C# Book.",
   "installer": "DownloadEXEFolder/CSharpCompiler-Setup.exe",
-  "sha256": "2B8C76A8D4C1B36B8570FD6EE3E2A25DEFAF9F596FA0B984FDF9DDA5EEAD700E",
-  "size": 91342313
+  "sha256": "33CB23BECB064AAA804B5831520B992559C7CB704167B8CC232BD3F59A971BDE",
+  "size": 91393479
 }
