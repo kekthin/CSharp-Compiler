@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "channel": "stable",
-  "releaseNotes": "Practice mode: after Check, the results now always open big enough to read, even after you resized the task and the editor (before, they could shrink to nothing, so you couldn't see what was wrong). The results have their own divider to resize them, a Hide button, and Show results to bring them back. Includes everything from 1.0.7: the Donations button, fair Practice checking, the Enter fix in autocomplete, the reference table and the 30-chapter C# Book.",
+  "releaseNotes": "Practice mode explains mistakes better: when only a number is wrong it says which one (for example \"24 should be 14: check how you compute it\"), and when your program asks for input with its own prompts it tells you they are fine, because the check ignores them. Includes 1.0.8 (the results always open big enough to read, with Hide and Show results) and everything from 1.0.7: the Donations button, fair Practice checking, the Enter fix in autocomplete, the reference table and the 30-chapter C# Book.",
   "installer": "DownloadEXEFolder/CSharpCompiler-Setup.exe",
-  "sha256": "33CB23BECB064AAA804B5831520B992559C7CB704167B8CC232BD3F59A971BDE",
-  "size": 91393479
+  "sha256": "5F20404552691590D0F515C3FD268471D6622E81839E0AE7AA22E23F65B6F2FE",
+  "size": 91389747
 }
