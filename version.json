@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "channel": "stable",
-  "releaseNotes": "Practice mode explains mistakes better: when only a number is wrong it says which one (for example \"24 should be 14: check how you compute it\"), and when your program asks for input with its own prompts it tells you they are fine, because the check ignores them. Includes 1.0.8 (the results always open big enough to read, with Hide and Show results) and everything from 1.0.7: the Donations button, fair Practice checking, the Enter fix in autocomplete, the reference table and the 30-chapter C# Book.",
+  "releaseNotes": "Six new themes: Ocean, Forest, Sunset, Neon, Sepia and High contrast, each with its own editor and console colors (Settings > Appearance or View > Theme). The Start tab now always stays as the first tab and can't be closed. Includes everything from 1.0.9: clearer Practice messages, readable check results, the Donations button, fair Practice checking, the Enter fix in autocomplete, the reference table and the 30-chapter C# Book.",
   "installer": "DownloadEXEFolder/CSharpCompiler-Setup.exe",
-  "sha256": "5F20404552691590D0F515C3FD268471D6622E81839E0AE7AA22E23F65B6F2FE",
-  "size": 91389747
+  "sha256": "D76AD087D548AD271F2AEDF73A6508B3BA20D73A240F7B2C5E521ED01E5C875B",
+  "size": 91571418
 }
